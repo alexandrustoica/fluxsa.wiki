@@ -1,12 +1,12 @@
 ```
-program -> #
+program -> 
 program -> block program 
 
-block -> #
+block -> 
 block -> declarations
 block -> statements
 
-declarations -> #
+declarations -> 
 declarations -> declaration declarations
 
 declaration -> type identifier "=" expression
@@ -17,8 +17,9 @@ type -> "String"
 
 identifier -> 0
 constant -> 1
+constant -> " 1 "
 
-statements -> #
+statements -> 
 statements -> statement statements
 
 statement -> assignment 
@@ -30,11 +31,12 @@ assignment -> identifier "=" expression ";"
 io_statement -> "read" identifier ";" 
 io_statement -> "print" expression ";"
 
-control_statement -> conditional_statement | loop_statement
+control_statement -> conditional_statement 
+control_statement -> loop_statement
 
 conditional_statement -> "if" "(" condition ")" "{" block "}" 
-conditional_statement -> conditional_statement {"else" "if" "(" condition ")" "{" block "}"} 
-conditional_statement -> conditional_statement {"else" "{" block"}"}
+conditional_statement -> conditional_statement "{" "else" "if" "(" condition ")" "{" block "}" "}" 
+conditional_statement -> conditional_statement "{" "else" "{" block"}" "}"
       
 condition -> expression 
 condition -> expression relation expression 
