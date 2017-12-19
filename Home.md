@@ -32,9 +32,9 @@ io_statement -> "print" expression ";"
 
 control_statement -> conditional_statement | loop_statement
 
-conditional_statement -> "if" "(" condition ")" "{" block "}" | 
-      conditional_statement {"else" "if" "(" condition ")" "{" block "}"} |
-      conditional_statement {"else" "{" block"}"}
+conditional_statement -> "if" "(" condition ")" "{" block "}" 
+conditional_statement -> conditional_statement {"else" "if" "(" condition ")" "{" block "}"} 
+conditional_statement -> conditional_statement {"else" "{" block"}"}
       
 condition -> expression 
 condition -> expression relation expression 
