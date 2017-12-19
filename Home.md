@@ -40,8 +40,8 @@ condition -> expression
 condition -> expression relation expression 
 
 expression -> sign_atom
-expression -> "(" atom ")"
-expression -> atom operation atom
+expression -> "(" expression ")"
+expression -> expression operation atom
 
 sign_atom -> atom
 sign_atom -> "-" atom
