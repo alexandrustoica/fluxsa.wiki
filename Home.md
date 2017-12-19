@@ -4,7 +4,7 @@ program -> block program
 
 block -> #
 block -> declarations
-block -> statement
+block -> statements
 
 declarations -> #
 declarations -> declaration declarations
