@@ -28,8 +28,8 @@ statement -> io_statement
 
 assignment -> identifier "=" expression ";" 
 
-io_statement -> "read" identifier ";" 
-io_statement -> "print" expression ";"
+io_statement -> "read" "(" ")" ";" 
+io_statement -> "print" "(" expression ")" ";"
 
 control_statement -> conditional_statement 
 control_statement -> loop_statement
